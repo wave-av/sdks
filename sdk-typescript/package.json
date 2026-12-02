@@ -14,7 +14,9 @@
     "overrides": {
       "hono": "^4.13.5",
       "@hono/node-server": "^1.19.15",
-      "qs": "^6.16.0"
+      "qs": "^6.16.0",
+      "@modelcontextprotocol/sdk>raw-body": "4.0.0",
+      "body-parser>raw-body": "4.0.0"
     }
   }
 }
