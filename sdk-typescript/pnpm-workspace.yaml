@@ -5,3 +5,6 @@ packages:
 # scripts by default. tsup (our bundler) needs it, so allow exactly this one.
 onlyBuiltDependencies:
   - esbuild
+
+overrides:
+  "raw-body@3": "4.0.0"
