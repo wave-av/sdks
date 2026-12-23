@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module Wave
-  # Voice — Text-to-speech synthesis and voice cloning
+  # Voice — Text-to-speech synthesis. Voice cloning is currently unavailable.
   class Voice
     def initialize(client)
       @client = client
@@ -21,7 +21,7 @@ module Wave
       @client.request("POST", "/voice/generate", body: body)
     end
 
-    # Clone a voice from audio samples (operationId: cloneVoice, POST /voice/clone).
+    # Clone a voice from audio samples (currently unavailable, returns 403) (operationId: cloneVoice, POST /voice/clone).
     def clone(body)
       @client.request("POST", "/voice/clone", body: body)
     end
