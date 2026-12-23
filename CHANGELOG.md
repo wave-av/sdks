@@ -21,6 +21,10 @@ All notable changes to this project are documented here. The format is based on
 
 ### Changed
 
+- **Voice cloning is documented as unavailable.** The API refuses every clone call with 403
+  `VOICE_CLONE_CONSENT_REQUIRED`: no voice is created. Every SDK keeps its clone methods
+  and types; only comments, docstrings and the vendored spec text changed.
+
 - **BREAKING for Go SDK consumers: the minimum Go version is now 1.25** (`sdk-go/go.mod`,
   raised from `1.24.0`). Go 1.24 reached end-of-life on 2026-02-10; the supported releases are
   1.25 and 1.26. The `go` directive is the minimum Go this published module demands of everyone
