@@ -36,7 +36,7 @@ Agents and short-lived sandboxes can skip the SDK entirely and call the gateway 
 ```
 sdk-typescript/packages/{core,clips,sdk}/   # the TS fleet (pnpm workspace)
 scripts/sync-from-monorepo.sh               # allowlist sync + fail-closed secret scan
-scripts/check-registry-parity.py            # declared-vs-published gate (vendored from wave-foundation)
+scripts/check-registry-parity.py            # declared-vs-published gate (vendored)
 scripts/ga/registry-cleanroom.mjs           # clean-room acceptance of what the REGISTRIES serve
 .github/workflows/publish-npm.yml           # OIDC trusted publishing + provenance
 .github/workflows/registry-parity.yml       # parity gate (declared version == published version)
