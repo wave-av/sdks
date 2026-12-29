@@ -5,7 +5,7 @@
  * Cursor, Cline, etc.) can probe multi-protocol device discovery from
  * any host without leaving their editor.
  *
- * Per ADR-0165. Plan: .claude/plans/wave-discovery-service/overview.md
+ * Per ADR-0165 (internal).
  */
 
 import { z } from 'zod';
