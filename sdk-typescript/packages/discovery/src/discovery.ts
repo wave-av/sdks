@@ -4,7 +4,7 @@
  * Public API: `waveAv.discovery.list(options)`. Calls
  * GET /v1/discovery with the caller's API key + org context.
  *
- * Per ADR-0165. Plan: .claude/plans/wave-discovery-service/overview.md
+ * Per ADR-0165 (internal).
  */
 
 export type WaveDiscoveryProtocol =
