@@ -1,7 +1,7 @@
 {
   "name": "@wave-av/voice",
   "version": "0.1.0",
-  "description": "Voice — text-to-speech & voice cloning",
+  "description": "Voice — text-to-speech",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",

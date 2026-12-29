@@ -5,7 +5,7 @@ import (
 	"net/url"
 )
 
-// VoiceService accesses the Voice product. Text-to-speech synthesis and voice cloning
+// VoiceService accesses the Voice product. Text-to-speech synthesis. Voice cloning is currently unavailable.
 type VoiceService struct{ c *Client }
 
 // VoiceListParams holds the optional query parameters for Voice.List.
@@ -46,7 +46,7 @@ func (s *VoiceService) GenerateSpeech(ctx context.Context, body VoiceGenerateReq
 	return &out, nil
 }
 
-// Clone — Clone a voice from audio samples (operationId: cloneVoice, POST /voice/clone).
+// Clone — Clone a voice from audio samples (currently unavailable, returns 403) (operationId: cloneVoice, POST /voice/clone).
 func (s *VoiceService) Clone(ctx context.Context, body VoiceCloneRequest) (*Voice, error) {
 	var out Voice
 	if err := s.c.doRequest(ctx, "POST", "/voice/clone", nil, body, &out); err != nil {

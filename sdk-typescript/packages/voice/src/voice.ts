@@ -1,7 +1,8 @@
 /**
  * WAVE SDK - Voice API
  *
- * Text-to-speech and voice cloning capabilities.
+ * Text-to-speech. Voice cloning is currently unavailable: the API refuses it with
+ * 403 `VOICE_CLONE_CONSENT_REQUIRED`. The clone methods stay so existing code still compiles.
  *
  * NOTE: This is a client SDK. All authorization checks are performed server-side.
  * The API will return 403 Forbidden if the user lacks required permissions.
@@ -262,6 +263,9 @@ export class VoiceAPI {
   /**
    * Start voice cloning job
    *
+   * Currently unavailable: every call is refused with 403 `VOICE_CLONE_CONSENT_REQUIRED`.
+   * No voice is created. Stock voices still work: see `listVoices`.
+   *
    * Requires: voice:clone permission
    */
   async cloneVoice(request: CloneVoiceRequest): Promise<VoiceCloneJob> {
@@ -274,6 +278,8 @@ export class VoiceAPI {
   /**
    * Get voice clone job status
    *
+   * Cloning is currently unavailable, so no new jobs exist. See `cloneVoice`.
+   *
    * Requires: voice:read permission
    */
   async getCloneJob(jobId: string): Promise<VoiceCloneJob> {
@@ -284,6 +290,8 @@ export class VoiceAPI {
 
   /**
    * List voice clone jobs
+   *
+   * Cloning is currently unavailable, so no new jobs exist. See `cloneVoice`.
    *
    * Requires: voice:read permission
    */
@@ -301,6 +309,8 @@ export class VoiceAPI {
   /**
    * Cancel a voice clone job
    *
+   * Cloning is currently unavailable, so no new jobs exist. See `cloneVoice`.
+   *
    * Requires: voice:clone permission
    */
   async cancelCloneJob(jobId: string): Promise<VoiceCloneJob> {
@@ -311,6 +321,8 @@ export class VoiceAPI {
 
   /**
    * Wait for voice cloning to complete
+   *
+   * Cloning is currently unavailable, so no new jobs exist. See `cloneVoice`.
    */
   async waitForClone(
     jobId: string,

@@ -1,4 +1,4 @@
-//! Voice — Text-to-speech synthesis and voice cloning
+//! Voice — Text-to-speech synthesis. Voice cloning is currently unavailable.
 #![allow(clippy::all)]
 use wave_core::{models, Client, Error};
 
@@ -36,7 +36,7 @@ impl<'a> Voice<'a> {
             .request("POST", "/voice/generate", &[], Some(body))
     }
 
-    /// Clone a voice from audio samples (operationId: cloneVoice, POST /voice/clone).
+    /// Clone a voice from audio samples (currently unavailable, returns 403) (operationId: cloneVoice, POST /voice/clone).
     pub fn clone(&self, body: &models::VoiceCloneRequest) -> Result<models::Voice, Error> {
         self.http.request("POST", "/voice/clone", &[], Some(body))
     }
