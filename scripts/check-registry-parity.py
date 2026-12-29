@@ -1,5 +1,5 @@
-# VENDORED from wave-av/wave-foundation scripts/check-registry-parity.py — do NOT fork the logic.
-# Refresh by re-copying from wave-foundation@master. Generic cross-registry 'declared == published' gate (#61).
+# VENDORED from WAVE's shared check-registry-parity.py — do NOT fork the logic.
+# Refresh by re-copying the shared file. Generic cross-registry 'declared == published' gate (#61).
 #!/usr/bin/env python3
 """check-registry-parity — generic cross-repo "registries match canonical" gate.
 
@@ -15,7 +15,7 @@ Generic + parametric: caller supplies the canonical-version source and each regi
 recipe. No registry hardcoded — works for any future combination.
 
 Usage (any consumer repo, in CI):
-  python3 wave-foundation/scripts/check-registry-parity.py \
+  python3 scripts/check-registry-parity.py \
     --canonical dispatch.yaml '^version: "([^"]+)"' \
     --registry 'npm @wave-av/dispatch'   'https://registry.npmjs.org/@wave-av/dispatch/latest'  '.version' \
     --registry 'PyPI wave-dispatch'      'https://pypi.org/pypi/wave-dispatch/json'             '.info.version' \
